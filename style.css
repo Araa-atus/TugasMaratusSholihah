@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    width: 60%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+  }
+  
+  p {
+    margin: 8px 0;
+  }
+  
+  hr {
+    margin: 20px 0;
+  }
+  
+  a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    background: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+  }
+  
+  a:hover {
+    background: #0056b3;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px; /* BESARIN TEKS */
+  }
+  
+  th, td {
+    padding: 15px; /* BESARIN SPACING */
+    text-align: center;
+  }
+  
+  th {
+    background: #007bff;
+    color: white;
+    font-size: 20px;
+  }
+  
+  td {
+    font-size: 18px;
+  }
+  
+  h2 {
+    font-size: 32px; /* Judul diperbesar */
+  }
